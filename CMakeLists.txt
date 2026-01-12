@@ -15,10 +15,10 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
 add_executable(http-client-awaitable
-    http_client_awaitable.cpp)
+  src/http_client_awaitable.cpp)
 
 add_executable(https-client-awaitable
-  https_client_awaitable.cpp)
+  src/https_client_awaitable.cpp)
 
 find_package(Boost REQUIRED CONFIG COMPONENTS headers)
 
